@@ -1,0 +1,109 @@
+.tour {
+  margin-top: 10rem;
+  grid-row: 3/4;
+  grid-column: 1/-1;
+  margin-right: 5rem;
+  margin-left: 10rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  justify-items: start;
+
+  &__first {
+    grid-column: 1/2;
+    //background-color: yellow;
+    display: grid;
+    grid-template-rows: 8rem 6rem 15rem 15rem;
+
+    &--title {
+      grid-row: 1/2;
+      font-size: 3rem;
+      color: $color-black;
+      font-weight: bolder;
+    }
+    &--subtitle {
+      width: 38rem;
+      grid-row: 2/3;
+      font-size: 1.4rem;
+      color: $color-grey-light-2;
+      //font-weight: bolder;
+    }
+    &--detail {
+      grid-row: 3/4;
+
+      &__grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      &::after {
+        margin-top: 5rem;
+        content: "";
+        height: 1px;
+        display: block;
+        background-color: $color-grey-light-1;
+      }
+    }
+
+    &--btn {
+      grid-row: 4/5;
+
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      justify-items: end;
+      align-items: end;
+    }
+  }
+  &__second {
+    grid-column: 2/3;
+    justify-self: center;
+
+    &--main-photo {
+      position: relative;
+
+      &__bg {
+        width: 50rem;
+        //height: 20rem;
+      }
+      &__sofa {
+        position: absolute;
+        top: 68%;
+        left: -10%;
+
+        width: 28rem;
+        border-radius: 2rem;
+      }
+
+      &__vase {
+        position: absolute;
+        bottom: -10%;
+        left: 50%;
+        width: 10rem;
+        height: 9rem;
+        border-radius: 2rem;
+      }
+      &__chair {
+        position: absolute;
+        bottom: -10%;
+        left: 75%;
+        width: 10rem;
+        height: 9rem;
+        border-radius: 2rem;
+      }
+
+      &__play {
+        position: absolute;
+        top: 40%;
+        left: 47%;
+        width: 5rem;
+        height: 5rem;
+        border-radius: 2rem;
+      }
+    }
+  }
+}
+.bg-tour {
+  grid-column: 2/3;
+  grid-row: 2/4;
+  margin-left: 25rem;
+  margin-top: 70%;
+}

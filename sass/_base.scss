@@ -1,0 +1,71 @@
+// COLOR VARIABLES
+$color-primary: #10b981;
+$color-primary-dark: #0b9567;
+$color-primary-light: #d1fae5;
+
+$color-secondary: #f59e0b;
+$color-black: #1b1c57;
+$color-danger: #ef4444;
+$color-danger-light: #fee2e2;
+$color-info: #1d4ed8;
+$color-info-light: #dbeafe;
+$color-white: #dbeafe;
+
+$color-grey-light-1: #e0e3eb;
+$color-grey-light-2: #888b97;
+$color-grey-light-3: #626687;
+
+$color-grey-dark-1: #54483a;
+$color-grey-dark-2: #6d5d4b;
+
+// FONT VARIABLES
+$font-primary: "Nunito", sans-serif;
+$font-display: "Josefin Sans", sans-serif;
+$bp-largest: 75em; ///1200px/16px
+$bp-large: 62.5em; //1000/16
+$bp-medium: 50em; //800/16
+$bp-small: 37.5em; //600
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: inherit;
+}
+html {
+  box-sizing: border-box;
+  font-size: 62.5%; //1rem= 10 px; 10px/16px = 62.5%
+  @media only screen and (max-width: $bp-largest) {
+    font-size: 50%; //1rem = 8px
+  }
+}
+
+body {
+  font-family: $font-primary;
+  color: $color-grey-dark-2;
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+.container {
+  display: grid;
+  grid-template-rows: 90vh repeat(7, auto);
+  grid-template-columns: repeat(2, 1fr);
+
+  //   @media only screen and (max-width: $bp-large) {
+  //     //display: grid;
+  //     grid-template-rows: 6rem 80vh min-content 40vw repeat(3, min-content);
+  //     grid-template-columns:
+  //       [full-start] minmax(6rem, 1fr) [center-start] repeat(
+  //         8,
+  //         [col-start] minmax(min-content, 14rem) [col-end]
+  //       )
+  //       [center-end] minmax(6rem, 1fr) [full-end];
+  //   }
+
+  //   @media only screen and (max-width: $bp-medium) {
+  //     //display: grid;
+  //     grid-template-rows: 6rem calc(100vh - 6rem);
+  //   }
+}

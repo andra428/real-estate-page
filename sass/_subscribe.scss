@@ -1,0 +1,128 @@
+.subscribe {
+  margin-left: 5rem;
+  margin-right: 5rem;
+  margin-top: 10rem;
+  grid-row: 6/7;
+  grid-column: 1/-1;
+  background-image: url("../img/Img-1.png");
+
+  background-position: center;
+  background-size: cover;
+  height: 40rem;
+  border-radius: 4rem;
+
+  position: relative;
+
+  &__title {
+    position: absolute;
+    top: 15%;
+    left: 33%;
+    z-index: 10;
+    width: 50rem;
+    text-align: center;
+  }
+
+  &__input {
+    position: absolute;
+    //grid-row: 3/4;
+    //grid-column: 2/3;
+    top: 57%;
+    left: 33%;
+    border-radius: 5rem;
+    height: 7rem;
+    width: 50rem;
+    border: 1px solid $color-grey-light-2;
+    display: grid;
+    grid-template-columns: 5rem 25rem 13rem;
+    background-color: white;
+    justify-content: center;
+    &__img {
+      grid-column: 1/2;
+      align-self: center;
+      justify-self: center;
+    }
+    &__text {
+      grid-column: 2/3;
+      height: 6.5rem;
+      align-self: center;
+      border: none;
+    }
+    &__btn {
+      grid-column: 3/4;
+      align-self: center;
+    }
+  }
+
+  &__img1 {
+    position: absolute;
+    top: 10%;
+    left: 2%;
+    width: 10rem;
+    border-radius: 2rem;
+    border: 1px solid white;
+  }
+
+  &__img2 {
+    position: absolute;
+    top: 50%;
+    left: 4%;
+    width: 4rem;
+    border-radius: 50%;
+    border: 1px solid white;
+  }
+
+  &__img3 {
+    position: absolute;
+    top: 16%;
+    left: 18%;
+    width: 3.5rem;
+    border-radius: 50%;
+    border: 1px solid white;
+  }
+
+  &__img4 {
+    position: absolute;
+    top: 55%;
+    left: 17.5%;
+    width: 6rem;
+    height: 6rem;
+    border-radius: 40%;
+    border: 1px solid white;
+  }
+  &__img5 {
+    position: absolute;
+    top: 11%;
+    right: 17.5%;
+    width: 7rem;
+    height: 7rem;
+    border-radius: 30%;
+    border: 1px solid white;
+  }
+  &__img6 {
+    position: absolute;
+    top: 40%;
+    right: 18%;
+    width: 4rem;
+    height: 4rem;
+    border-radius: 50%;
+    border: 2px solid white;
+  }
+  &__img7 {
+    position: absolute;
+    top: 33%;
+    right: 8%;
+    width: 4rem;
+    height: 4rem;
+    border-radius: 50%;
+    border: 2px solid white;
+  }
+  &__img8 {
+    position: absolute;
+    top: 55%;
+    right: 7%;
+    width: 6rem;
+    height: 6rem;
+    border-radius: 40%;
+    border: 2px solid white;
+  }
+}

@@ -1,0 +1,206 @@
+.btn-inline {
+  border: 1px solid $color-white;
+  color: $color-white;
+  font-size: 1.4rem;
+  width: 10rem;
+  padding-bottom: 0.8rem;
+  padding-top: 0.8rem;
+  padding-left: 1.6rem;
+  padding-right: 1.6rem;
+  display: inline-block;
+  background-color: transparent;
+  cursor: pointer;
+  transition: all 0.2s;
+  border-radius: 100px;
+
+  &:hover {
+    color: $color-primary-dark;
+    border: 1px solid $color-primary-dark;
+  }
+}
+.btn-sign {
+  border: 1px solid $color-primary-dark;
+  color: $color-primary-dark;
+  font-size: 1.4rem;
+  width: 10rem;
+  font-weight: 400;
+  padding-bottom: 0.8rem;
+  padding-top: 0.8rem;
+  padding-left: 1.6rem;
+  padding-right: 1.6rem;
+  display: inline-block;
+  background-color: $color-primary-light;
+  cursor: pointer;
+  transition: all 0.2s;
+  border-radius: 100px;
+
+  &:hover {
+    color: $color-primary;
+  }
+}
+
+.btn-input {
+  border: 1px solid $color-primary;
+  color: white;
+  font-size: 1.3rem;
+  font-weight: 400;
+  width: 12rem;
+  height: 5rem;
+  display: inline-block;
+  background-color: $color-primary;
+  cursor: pointer;
+  transition: all 0.2s;
+  border-radius: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  &:hover {
+    background-color: $color-primary-dark;
+  }
+}
+
+.btn-feature {
+  border: 1px solid $color-primary-light;
+  color: $color-primary-dark;
+  font-size: 1.5rem;
+  font-weight: 400;
+  width: 14rem;
+  height: 5rem;
+  display: inline-block;
+  background-color: $color-primary-light;
+  cursor: pointer;
+  transition: all 0.2s;
+  border-radius: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  &:hover {
+    background-color: white;
+    border: 1px solid $color-primary-dark;
+  }
+}
+
+.btn-feature2 {
+  border: 1px solid $color-primary-dark;
+  color: $color-primary-dark;
+  font-size: 1.5rem;
+  font-weight: 400;
+  width: 14rem;
+  height: 5rem;
+  display: inline-block;
+  background-color: white;
+  cursor: pointer;
+  transition: all 0.2s;
+  border-radius: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  &:hover {
+    background-color: $color-primary-light;
+    border: none;
+  }
+}
+.wider {
+  width: 16rem;
+}
+
+.btn-arrow {
+  border: 1px solid $color-primary;
+  margin-top: 1rem;
+  width: 5rem;
+  height: 5rem;
+  //display: inline-block;
+  background-color: white;
+  cursor: pointer;
+  transition: all 0.2s;
+  border-radius: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  &:hover {
+    background-color: $color-primary-light;
+  }
+}
+
+.green {
+  background-color: $color-primary;
+}
+.greenLight {
+  background-color: $color-primary-light;
+}
+
+.detail1 {
+  font-size: 1.6rem;
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+
+  &__svg {
+    width: 4rem;
+    height: 4rem;
+    margin-right: 1rem;
+  }
+}
+
+.people-detail {
+  //grid-row: 3/4;
+  //margin-top: 2rem;
+  align-self: end;
+  justify-self: start;
+
+  display: flex;
+  align-items: center;
+  &__photo {
+    box-sizing: content-box;
+    height: 5rem;
+    width: 5rem;
+    border-radius: 50%;
+    border: 3px solid #fff;
+    margin-right: 1rem;
+  }
+
+  &__text {
+    display: flex;
+    flex-direction: column;
+  }
+  &__name {
+    font-size: 1.7rem;
+    color: $color-black;
+    font-weight: bold;
+  }
+  &__location {
+    font-size: 1.5rem;
+    color: $color-grey-dark-1;
+  }
+}
+
+.tour-bg {
+  background-image: url("../img/Blur-BG.svg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.man-detail {
+  display: flex;
+  align-items: center;
+
+  &__photo {
+    box-sizing: content-box;
+    height: 5rem;
+    width: 5rem;
+    border-radius: 50%;
+    border: 3px solid #fff;
+    margin-right: 1rem;
+  }
+
+  &__text {
+    display: flex;
+    flex-direction: column;
+  }
+  &__name {
+    font-size: 1.7rem;
+    color: $color-black;
+  }
+}

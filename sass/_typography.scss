@@ -1,0 +1,123 @@
+%heading {
+  font-family: $font-display;
+  font-weight: 400;
+}
+
+.heading-1 {
+  @extend %heading;
+  font-size: 4rem;
+  color: $color-black;
+  //line-height: 1;
+}
+
+.heading-2 {
+  @extend %heading;
+  font-size: 2rem;
+  font-weight: bolder;
+  color: $color-black;
+}
+
+.heading-3 {
+  @extend %heading;
+  font-size: 2.4rem;
+  color: $color-black;
+}
+.heading-5 {
+  @extend %heading;
+  font-size: 1.8rem;
+  color: $color-black;
+  font-weight: bolder;
+}
+
+.heading-5-2 {
+  @extend %heading;
+  font-size: 1.8rem;
+  color: $color-grey-light-3;
+}
+.line {
+  margin-top: 3rem;
+  margin-bottom: 3rem;
+  &::after {
+    content: "";
+    margin-top: 3rem;
+    display: block;
+    width: 5rem;
+    height: 2px;
+    margin: 0 auto;
+    background-color: $color-primary;
+  }
+}
+.heading-4 {
+  @extend %heading;
+  font-size: 1.6rem;
+  color: $color-grey-light-2;
+  font-weight: bolder;
+}
+.heading-4-2 {
+  @extend %heading;
+  font-size: 1.6rem;
+  color: $color-grey-light-2;
+}
+.heading-6 {
+  @extend %heading;
+  font-size: 1rem;
+  color: $color-grey-light-2;
+}
+
+.sm-text {
+  margin-left: 1rem;
+  font-size: 1.6rem;
+  color: $color-grey-light-2;
+}
+
+.recomandation {
+  color: $color-secondary;
+  font-size: 1.4rem;
+}
+.btn {
+  background-color: $color-primary;
+  color: #fff;
+  border: none;
+  border-radius: 0;
+  font-family: $font-display;
+  font-size: 1.5rem;
+  text-transform: uppercase;
+  padding: 1.8rem 3rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  &:hover {
+    background-color: $color-primary-dark;
+  }
+}
+.mb-sm-left {
+  margin-left: 2rem;
+}
+
+.mb-bg-left {
+  margin-left: 30rem;
+}
+.mb-md-top {
+  margin-top: 2rem;
+}
+.mb-bg-top {
+  margin-top: 5rem;
+}
+.mb-sm-top {
+  margin-top: 1rem;
+}
+
+.mb-sm {
+  margin-bottom: 1rem;
+}
+
+.mb-md {
+  margin-bottom: 3rem;
+}
+
+.mb-lg {
+  margin-bottom: 4rem;
+}
+
+.mb-hg {
+  margin-bottom: 8rem;
+}

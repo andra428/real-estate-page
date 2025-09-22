@@ -1,0 +1,79 @@
+.footer {
+  grid-column: 1/-1;
+  grid-row: 8/9;
+
+  height: 40rem;
+
+  display: grid;
+  grid-template-rows: 30rem 10rem;
+  background-image: url("../img/Group_370.png");
+  background-size: auto 100%;
+  background-position: bottom right;
+  background-repeat: no-repeat;
+
+  &__first {
+    margin-left: 5rem;
+    grid-row: 1/2;
+    display: grid;
+    grid-template-columns: 45rem 25rem 25rem 40rem;
+
+    &--logo {
+      grid-column: 1/2;
+      justify-self: start;
+      &__imgs {
+        margin-right: 2rem;
+        width: 4rem;
+        height: 4rem;
+      }
+    }
+    &--property {
+      grid-column: 2/3;
+      justify-self: center;
+    }
+
+    &--article {
+      grid-column: 3/4;
+      justify-self: center;
+    }
+    &--contact {
+      grid-column: 4/5;
+      justify-self: center;
+    }
+  }
+  &__second {
+    grid-row: 2/3;
+    justify-self: center;
+    align-self: center;
+    &--card {
+      width: 50rem;
+      height: 7rem;
+      border-radius: 5rem;
+      background-color: $color-primary-light;
+      position: relative;
+      &__cookie {
+        position: absolute;
+        top: 32%;
+        left: 7%;
+      }
+      &__text {
+        position: absolute;
+        top: 30%;
+        left: 15%;
+        font-size: 1.6rem;
+        color: $color-primary-dark;
+        font-weight: bolder;
+      }
+      &__letter-x {
+        position: absolute;
+        top: 32%;
+        right: 10%;
+      }
+    }
+  }
+}
+.link {
+  text-decoration: none;
+  &:hover {
+    color: $color-grey-light-3;
+  }
+}
